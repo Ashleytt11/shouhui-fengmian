@@ -2,6 +2,8 @@
 
 将学术公众号文章中选定的核心图重绘成简笔画与手写线稿风格。正文配图默认沿用原图尺寸，指定做封面时按项目画幅适配。图内配色以数据含义与阅读需求为准。
 
+三张封面案例的外层纸底均以 Day 2 Forking 的浅暖白为准，参考取样色为 `#F8F7F2`。制作新封面可直接使用[纸底素材](assets/cover-paper.png)。
+
 ## 使用
 
 将仓库内容放入 Codex 的 `~/.codex/skills/scientific-handdrawn-restyle/`，保留 `SKILL.md` 与 `assets/` 的相对位置。把选定的原图发给 Codex，例如「用 scientific-handdrawn-restyle 重绘这张图，作为正文配图，保留原尺寸与数据色标」。具体规则见 [SKILL.md](SKILL.md)。
